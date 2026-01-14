@@ -1,0 +1,87 @@
+# ninja log v6
+5	26	7872508026904405	CMakeFiles/clean.additional	baedbe210acaa455
+27	37	7872508027121208	clean	577b940aee94fbd7
+611	1393	7872508034033197	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+9	578	7872508033197260	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	578	7872508033197260	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+9	578	7872508033197260	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	578	7872508033197260	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+564	3103	7872504211225160	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+573	3178	7872504211314737	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+584	3671	7872504211421856	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+3671	3930	7872504242230486	RISCV_pipeline.exe	6f548fd2ca2ec66
+9	479	7872510659976895	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	479	7872510659976895	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+9	479	7872510659976895	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	479	7872510659976895	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+480	2793	7872510660482999	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+489	2859	7872510660567944	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+501	3329	7872510660696948	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+3329	3548	7872510688946640	RISCV_pipeline.exe	6f548fd2ca2ec66
+35	69	7872712332231653	CMakeFiles/clean.additional	baedbe210acaa455
+69	83	7872712332581833	clean	577b940aee94fbd7
+21	615	7872712339065385	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+21	615	7872712339065385	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+21	615	7872712339065385	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+21	615	7872712339065385	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+651	1648	7872712339906278	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+616	3147	7872712339585682	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+626	3212	7872712339682954	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+5	30	7872713275691418	CMakeFiles/clean.additional	baedbe210acaa455
+30	51	7872713275979306	clean	577b940aee94fbd7
+8	543	7872713281902460	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+8	543	7872713281902460	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+8	543	7872713281902460	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+8	543	7872713281902460	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+574	1441	7872713282702785	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+543	3050	7872713282398350	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+553	3101	7872713282492422	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+564	3689	7872713282584468	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+3690	3967	7872713313854670	RISCV_pipeline.exe	6f548fd2ca2ec66
+5	30	7872727692559617	CMakeFiles/clean.additional	baedbe210acaa455
+30	42	7872727692807992	clean	577b940aee94fbd7
+10	545	7872727698595034	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+10	545	7872727698595034	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+10	545	7872727698595034	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+10	545	7872727698595034	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+577	1388	7872727699317787	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+546	2925	7872727699084297	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+556	3036	7872727699182826	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+566	3594	7872727699276503	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+3595	3857	7872727729557734	RISCV_pipeline.exe	6f548fd2ca2ec66
+5	31	7872731393596941	CMakeFiles/clean.additional	baedbe210acaa455
+31	43	7872731393857743	clean	577b940aee94fbd7
+9	557	7872731399751183	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	557	7872731399751183	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+9	557	7872731399751183	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	557	7872731399751183	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+591	1549	7872731400599068	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+558	3133	7872731400265901	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+568	3167	7872731400362674	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+578	3658	7872731400456908	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+3658	3879	7872731431265521	RISCV_pipeline.exe	6f548fd2ca2ec66
+28	204	7873461182622409	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+28	204	7873461182622409	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+28	204	7873461182622409	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+28	204	7873461182622409	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+206	2801	7873461184392905	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+2801	3081	7873461210344607	RISCV_pipeline.exe	6f548fd2ca2ec66
+56	610	7873526446528496	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+56	610	7873526446528496	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+56	610	7873526446528496	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+56	610	7873526446528496	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+612	3081	7873526447132884	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+631	3157	7873526447327628	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+643	5395	7873526447423467	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
+5	33	7892209894932761	CMakeFiles/clean.additional	baedbe210acaa455
+33	45	7892209895260753	clean	577b940aee94fbd7
+6	28	7892209958706335	CMakeFiles/clean.additional	baedbe210acaa455
+29	40	7892209958949953	clean	577b940aee94fbd7
+9	903	7892209968258775	RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	903	7892209968258775	RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+9	903	7892209968258775	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/timestamp	26275160f52c6963
+9	903	7892209968258775	C:/Users/Ritya Singh/Desktop/C++ Work/RISCV_pipeline/build/Desktop_Qt_6_10_1_MinGW_64_bit-Debug/RISCV_pipeline_autogen/mocs_compilation.cpp	26275160f52c6963
+941	2761	7892209969203562	CMakeFiles/RISCV_pipeline.dir/pipeline.cpp.obj	25ce2e20e2d9b50a
+903	3751	7892209968821459	CMakeFiles/RISCV_pipeline.dir/RISCV_pipeline_autogen/mocs_compilation.cpp.obj	1f17744027eb5956
+914	3811	7892209968935028	CMakeFiles/RISCV_pipeline.dir/main.cpp.obj	311c8238d2e67311
+925	4704	7892209969022857	CMakeFiles/RISCV_pipeline.dir/mainwindow.cpp.obj	485f7fecf3078990
